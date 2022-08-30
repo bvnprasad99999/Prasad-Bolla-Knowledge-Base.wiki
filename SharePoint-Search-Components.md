@@ -1,0 +1,1 @@
+Please click [here](https://github.com/bvnprasad99999/Prasad-Bolla-Knowledge-Base/blob/main/SharePoint%20Search%20Components.pdf) to read the file.
